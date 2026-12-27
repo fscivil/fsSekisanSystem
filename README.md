@@ -1,4 +1,4 @@
-### 📥 最新版ダウンロード（Ver11.7）    https://github.com/fscivil/fsSekisanSystem/blob/main/fssekisan118.zip
+### 📥 最新版ダウンロード（Ver11.8）：[fssekisan118.zip](https://github.com/fscivil/fsSekisanSystem/raw/main/fssekisan118.zip)
 
 ```
 ・Excel 積算
@@ -9,7 +9,7 @@
 ・無料 積算ソフト
 ```
 
-＃fs積算System（Ver11.7）
+＃fs積算System（Ver11.8）
 
 　Excel/VBA で作成した土木工事向け積算支援ツール「fs積算System」の公開リポジトリです。
  
@@ -140,28 +140,31 @@
 ## ■ 動作環境
  　　・Windows  11  
 　　 ・Microsoft Excel2024
-```
+
 ## ■ インストール方法
-　　 1. 本リポジトリの **Releases** または **ZIP ファイル** をダウンロード  
-　　 2. ZIP を任意のフォルダに展開  （C:/fs積算）
-　　 3. Excel マクロを有効にして起動  
-　　 4. `fs積算System.xlsm` を開くと利用できます
-```
-```
+1. 最新版の [fssekisan118.zip](https://github.com/fscivil/fsSekisanSystem/raw/main/fssekisan118.zip)（Ver11.8）をダウンロードします。
+2. ダウンロードした ZIP を右クリックして「プロパティ」を開き、「セキュリティ」の「許可する」にチェックを入れて「OK」を押します（表示がない場合は不要です）。
+3. ZIP を `C:\` に展開します。ZIP の中に `fs積算` フォルダが入っているので、`C:\fs積算` ができれば完了です。
+4. `C:\fs積算\積算＆予算\fs積算System.xlsm` を開き、マクロを有効にします。
+5. メイン画面に「Ver 11.8」と表示されれば、最新版が入っています。
+
+マクロがブロックされる場合は、同梱の `マクロの有効化.xlsx` をご覧ください。
+
 ## ファイル構成
 
+```
 fs積算
 ├─ fsStart.xlsm（補助ファイル）
-├─ /下請け契約稟議
+├─ /下請契約稟議
 ├─ /原価分析
 ├─ /実施予算書
-├─ /受注報告暑
+├─ /受注報告書
 ├─ /出来高調書
 ├─ /請求用出来高調書
 └─ /積算＆予算
     ├─ fs積算System.xlsm（メインファイル）
     ├─ /data
-    ├─ /Mail内訳
+    ├─ /MAIL内訳
     ├─ /資材外注依頼
     ├─ /資料
     ├─ /代価項目実行退避
